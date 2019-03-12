@@ -5,7 +5,7 @@
 
 | Description    | Who can      | After                          |
 |---------|-----------|--------------------------------------|
-| the action of enrolling for website.It requires to fill in the sign up form **once**.      | <p>Status:Guest</p>      |  <p>_Status:_User, Lawyer</p> |
+| the action of enrolling for website.It requires to fill in the sign up form **once**.      | <p>_Status_:Guest</p>      |  <p>_Status_:User, Lawyer</p> |
 
 ```  POST ``` ``` /signup ```
 
@@ -42,7 +42,7 @@ This address shoulb be submitted in e-mail field, so later it can be used by use
 
 | Description    | Who can      | After                          |
 |---------|-----------|--------------------------------------|
-| the process by which an individual gains access to a system by identifying and authenticating themselves.       | <p>Status:User, Lawyer</p>      |  <p>_Status:_User, Lawyer</p> |
+| the process by which an individual gains access to a system by identifying and authenticating themselves.       | <p>_Status_:User, Lawyer</p>      |  <p>_Status_:User, Lawyer</p> |
 
 ```  GET  ``` ``` /login ```
 
@@ -64,7 +64,7 @@ User should fill out with password that was created in pair with username. If us
 
 | Description    | Who can      |                           
 |---------|-----------|
-| the action of invalidating the current password for an account on a website, requiring the user to enter and verify a new password.      | <p>_Status:_User, Lawyer</p>      |
+| the action of invalidating the current password for an account on a website, requiring the user to enter and verify a new password.      | <p>_Status_:User, Lawyer</p>      |
 
 ### _ALgorithm_:
 >1.Be registered.<br>
@@ -78,7 +78,7 @@ User should fill out with password that was created in pair with username. If us
 
 | Description    | Who can      | 
 |---------|-----------|
-| the process of removing existing password and setting new instead.      | <p>Status:User, Lawyer</p>      | 
+| the process of removing existing password and setting new instead.      | <p>_Status_:User, Lawyer</p>      | 
 
 ### _ALgorithm_:
 >1.Be registered.<br>
@@ -91,7 +91,7 @@ User should fill out with password that was created in pair with username. If us
 
 | Description    | Who can      | After                          |
 |---------|-----------|--------------------------------------|
-| the action of removing existing account from the site with the inability to restore it.      | <p>Status:User, Lawyer</p>      |  <p>Status:Guest</p> |
+| the action of removing existing account from the site with the inability to restore it.      | <p>_Status_:User, Lawyer</p>      |  <p>_Status_:Guest</p> |
 
 ### _ALgorithm_:
 >1.Be registered.<br>
@@ -102,7 +102,7 @@ User should fill out with password that was created in pair with username. If us
 
 ***
 
-2. # NAVIGATION ON THE SITE
+# 2.NAVIGATION ON THE SITE
 
 ## Website structure
 
@@ -116,42 +116,53 @@ User should fill out with password that was created in pair with username. If us
 * ## VISIT THE MAIN PAGE
 | Description    | Who can      |                          
 |---------|-----------|
-| The main(or home) page is used to facilitate navigation to other pages on the site by providing links to prioritized and recent articles and pages.       | <p>Status:Guest, User, Lawyer</p>      |  
+| The main(or home) page is used to facilitate navigation to other pages on the site by providing links to prioritized and recent articles and pages.       | <p>_Status_:Guest, User, Lawyer</p>      |  
 
 
 * ## VISIT THE NEWS PAGE 
 | Description    | Who can      |                          
 |---------|-----------|
-| The news page is about last updates.     | <p>Status:Guest, User, Lawyer</p>      | 
+| The news page is about last updates.     | <p>_Status_:Guest, User, Lawyer</p>      | 
 
 
 * ## VISIT THE 'ABOUT US" PAGE
 
 | Description    | Who can      |                          
 |---------|-----------|
-| Brief description about company.      | <p>Status:Guest, User, Lawyer</p>      | 
+| Brief description about company.      | <p>_Status_:Guest, User, Lawyer</p>      | 
 
 ***
 
-3. # 
-* ## SEE THE DATE OF PUBLICATION
+
+* ## SEE THE CATEGORIES OF QUESTIONS
+
+```  GET ``` ``` /questions ```
+
+
 | Description    | Who can      |                          
 |---------|-----------|
-|      | <p>Status:Guest, User, Lawyer</p>      | 
-***
+|  structured list of quiestions topics   | <p>_Status_:Guest, User, Lawyer</p>      |
+ 
+### Categories:
 
-4. # ACCOUNT 
+
+
+# 3.QUIESTIONS AND ANSWERS 
+
+
+
+# 4.ACCOUNT 
 * ## CREATE/ UPDATE/ DELETE ACCOUNT INFORMATION
 | Description    | Who can      |                          
 |---------|-----------|
-| Change profile information/Customize it     | <p>Status:Guest, User, Lawyer</p>      | 
+| Change profile information/Customize it     | <p>_Status_:Guest, User, Lawyer</p>      | 
 
 ## Account details:
 
 #### _avatar_
 Avatar is the graphical representation of the user. User may change it anytime.
 #### _password_
-#### _full name
-#### _email
+#### _full name_
+#### _email_
 
 
