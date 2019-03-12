@@ -15,10 +15,15 @@ Nowadays, the development of new technologies is fast. In our country, the penet
 
 # Objectives
 _For citizens:_
-**Getting an answer.** To develop such system where users of this system can find or ask questions that they want to get answer for it.
+* **Getting an answer.** To develop such system where users of this system can find or ask questions that they want to get answer for it.
+***
+
 _For lawyers:_
-**Answer to questions.** To develop such system which will allow to answer for questions that lawyers want to help for citizens and improve professional skills, communicate with colleagues and by increasing personal popularity - find new customers.
+* **Answer to questions.** To develop such system which will allow to answer for questions that lawyers want to help for citizens and improve professional skills, communicate with colleagues and by increasing personal popularity - find new customers.
+
+***
+
 _For all:_
-**User-friendliness.** To develop such system that will be convenient for all users of this system.
+* **User-friendliness.** To develop such system that will be convenient for all users of this system.
 Getting information. To develop such system that will  contain useful information about the state of the legal sphere in the country (news for example) for all users.
 
