@@ -9,7 +9,7 @@
 
 ```  POST ``` ``` /signup ```
 
-### _ALgorithm_:
+### _Algorithm_:
 >1.Visit the Online Law Consulant site in your browser.<br>
 >2.Click on "Sign Up"button in the top right corner of the site.<br>
 >3.Fill out your information in the registration screen in all fields.<br>
@@ -46,7 +46,7 @@ This address shoulb be submitted in e-mail field, so later it can be used by use
 
 ```  GET  ``` ``` /login ```
 
-### _ALgorithm_:
+### _Algorithm_:
 >1.Visit the Online Law Consulant site in your browser.<br>
 >2.Click on "Log In"button in the top right corner of the site.<br>
 >3.Submit username(or email) and password to fields in log in form.<br>
@@ -66,7 +66,7 @@ User should fill out with password that was created in pair with username. If us
 |---------|-----------|
 | the action of invalidating the current password for an account on a website, requiring the user to enter and verify a new password.      | <p>_Status_:User, Lawyer</p>      |
 
-### _ALgorithm_:
+### _Algorithm_:
 >1.Be registered.<br>
 >2.Open Log In form.<br>
 >3.Click on "Lost Password" button.<br>
@@ -80,7 +80,7 @@ User should fill out with password that was created in pair with username. If us
 |---------|-----------|
 | the process of removing existing password and setting new instead.      | <p>_Status_:User, Lawyer</p>      | 
 
-### _ALgorithm_:
+### _Algorithm_:
 >1.Be registered.<br>
 >2.Visit the Profile Page.<br>
 >3.Click on "Change Password" button.<br>
@@ -93,7 +93,7 @@ User should fill out with password that was created in pair with username. If us
 |---------|-----------|--------------------------------------|
 | the action of removing existing account from the site with the inability to restore it.      | <p>_Status_:User, Lawyer</p>      |  <p>_Status_:Guest</p> |
 
-### _ALgorithm_:
+### _Algorithm_:
 >1.Be registered.<br>
 >2.Visit the Profile Page.<br>
 >3.Click on "Delete Account"button.<br>
