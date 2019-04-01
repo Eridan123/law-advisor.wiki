@@ -111,7 +111,8 @@ User should fill out with password that was created in pair with username. If us
 #### News *
 #### Questions
 #### Lawyers
-#### Users *
+#### About Us*
+
 
 * ## VISIT THE MAIN PAGE
 | Description    | Who can      |                          
@@ -132,24 +133,6 @@ User should fill out with password that was created in pair with username. If us
 | Brief description about company.      | <p>_Status_:Guest, User, Lawyer</p>      | 
 
 ***
-
-
-* ## SEE THE CATEGORIES OF QUESTIONS
-
-```  GET ``` ``` /questions ```
-
-
-| Description    | Who can      |                          
-|---------|-----------|
-|  structured list of quiestions topics   | <p>_Status_:Guest, User, Lawyer</p>      |
- 
-### Categories:
-
-
-
-# 3.QUIESTIONS AND ANSWERS 
-
-
 
 # 4.ACCOUNT 
 * ## CREATE/ UPDATE/ DELETE ACCOUNT INFORMATION
