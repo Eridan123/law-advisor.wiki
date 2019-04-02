@@ -1,8 +1,9 @@
 *-sprint1
 **-sprint2
 
+
 # 1.SEARCH BOX**
-* ## Search quiestion
+* ## Search question
 
 | Description    | Who can      | 
 |---------|-----------|
@@ -11,12 +12,12 @@
 
 ### _Algorithm_:
 >1.Go to the Main page.<br>
->2.Start typing query.<br>
->3.After query will be done, click to the button "Search" to search for.<br>
+>2.Start typing query in the search field.<br>
+>3.After query will be done, click to the search icon  to search for.<br>
 
 ###  What can be found using this feature :
 
-#### _quiestions_(by title)
+#### _questions_(by title)
 Returns to the user questions with characters that match the user's entered characters, if such questions exist
 if not, it will return to him
 string: "no matches"
@@ -28,26 +29,40 @@ string: "no matches"
 
 ## Website structure
 
-### Pages: 
+### LEFT SIDE BAR: 
+
 #### Main *
 #### News *
-#### Questions**
-#### Lawyers
+#### Categories of questions**
 #### About Us*
 
+![leftsidebar](https://user-images.githubusercontent.com/43117184/55386563-9579a500-5551-11e9-8d28-745b27417d16.jpeg)
 
-* ## CATEGORIES OF QUIESTIONS**
-| Description    | Who can      |                          
-|---------|-----------|
-| Contains questions divided into relevant categories       | <p>_Status_:Guest, User, Lawyer</p>      |  
+### AT THE TOP OF THE SITE:
+
+#### Search Bar**
+#### All questions**
+#### Most Liked**(exist, but not implemented)
+#### Newest**(exist, but not implemented)
+#### Unanswered**(exist, but not implemented)
+
+![navigation](https://user-images.githubusercontent.com/43117184/55386775-0ae57580-5552-11e9-8914-84d600b6c0f9.jpeg)
+
+### DASHBOARD
+
+![body](https://user-images.githubusercontent.com/43117184/55386806-19339180-5552-11e9-9725-29f7c758bdfe.jpeg)
+
+
+* ## CATEGORIES OF QUESTIONS**
+| Description    |                         
+|---------|
+| Contains questions divided into relevant categories       | 
 
 ## Categories:
 
-* _Unanswered Questions_
-
 #### Answered:
-* _Marriage and family_
 
+* _Marriage and family_
 * _Citizenship, passport, registration_
 * _Border, Visa, Customs_ 
 * _Traffic accident, traffic police, car design_
@@ -64,14 +79,61 @@ string: "no matches"
 * _Labor law_
 * _Criminal proceedings_
 
-#### Other:
-* _FAO_
-* _Most Liked Quiestions_
-* _Newest_
-* _Others_ 
+#### Other
+
+* ## ALL QUESTIONS
+| Description    |                         
+|---------|
+| Contains all questions(answered and unanswered)       | 
+
+* ## MOST LIKED
+| Description    |                         
+|---------|
+| Contains questions with the biggest amount of likes among other questions    | 
+
+## Prerequisite feature:
+#### Like Question
+| Description    | Who can      |                          
+|---------|-----------|
+| With click on "like" Button(represented in gui) user can express that they like this question     | <p>_Status_:User, Lawyer</p>      |  
 
 
-# 3.QUIESTIONS AND ANSWERS**
+### _Algorithm_:
+>1.Find like button allocated near to each question.<br>
+>2.Click it<br>
+
+
+
+* ## DISLIKE QUESTION
+
+| Description    | Who can      |                          
+|---------|-----------|
+| With click on "dislike" Button(represented in gui) user can express that they does not like this question      | <p>_Status_: User, Lawyer</p>      |  
+
+### _Algorithm_:
+>1.Find dislike button allocated near to each question.<br>
+>2.Click it<br>
+
+
+* ## NEWEST
+
+| Description    |                          
+|---------|
+| List of questions that were been created recently      |
+
+  
+
+#### Time Limit:
+
+
+* ## UNANSWERED:
+| Description    |                        
+|---------|
+| List of questions that were not  been answered     | 
+
+
+
+# 3.QUESTIONS AND ANSWERS
 
 * ## ASK QUESTION
 | Description    | Who can      |                          
@@ -80,25 +142,45 @@ string: "no matches"
 
 ### _Algorithm_:
 >1.Go to the Main page.<br>
->2.Go to the "Questions".<br>
->3.Write down own quiestion.<br>
->4.Click on the ask quiestion button.<br>
+>1.Find "Ask question" button which allocated at top right side of the site.<br>
+>2.Click on the "Ask question button".<br>
+>3.Write down own question.<br>
+>4.Click on the submit button.<br>
 
 * ## SEE WHO ANSWERS
+| Description    | Who can      |                          
+|---------|-----------|
+| Main function of the site     | <p>_Status_: User, Lawyer</p>      | 
 
 
-# 4.RAITING/TOP**
+# 4.RATING/TOP**
  
 * ## SEE TOP ACTIVE LAWYERS
+| Description    | Who can      |                          
+|---------|-----------|
+| Main function of the site     | <p>_Status_: User, Lawyer</p>      | 
+
 
 * ## SEE TOP 10 LAWYERS
+| Description    | Who can      |                          
+|---------|-----------|
+| Main function of the site     | <p>_Status_: User, Lawyer</p>      | 
 
 
 
-# 4. ADMIN PRIVILEGIES**
+
+# 4. ADMIN PRIVILEGES**
 
 * ## DELETE USERS
+| Description    | Who can      |                          
+|---------|-----------|
+| Remove user from database     | <p>_Status_: Admins</p>      | 
+
 * ## BUN USERS
+| Description    | Who can      |                          
+|---------|-----------|
+|     | <p>_Status_: Admins</p>      | 
+
 
 
 
