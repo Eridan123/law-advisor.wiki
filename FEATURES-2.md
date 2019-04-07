@@ -72,7 +72,7 @@ etc
 ### _Algorithm_:
 >1.Go to the Main page.<br>
 >1.Find "Ask question" button which allocated at top right side of the site.<br>
->2.Click on the "Ask question button".<br>
+>2.Click on the "Ask question" button.<br>
 >3.Write down own question and subject.<br>
 >4.Click on the submit button.<br>
 
@@ -100,7 +100,7 @@ etc
 ***
 
 
-# 4. ADMIN PRIVILEGES**
+# 5. ADMIN PRIVILEGES**
 
 * ## DELETE USERS
 | Description    | Who can      |                          
