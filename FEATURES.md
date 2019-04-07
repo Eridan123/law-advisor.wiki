@@ -159,7 +159,7 @@ After a user login, user will have access from same machine to all its data even
 ***
 
 # 4.ACCOUNT 
-* ## CREATE/ UPDATE/ DELETE ACCOUNT INFORMATION
+* ## UPDATE/ DELETE ACCOUNT INFORMATION
 | Description    | Who can      |                          
 |---------|-----------|
 | Change profile information/Customize it     | <p>_Status_:Guest, User, Lawyer</p>      | 
