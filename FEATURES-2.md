@@ -9,19 +9,19 @@
 |---------|-----------|
 | allow users to enter a query to be submitted to a Web search engine server-side script, where an index database is queried for entries that contain one or more of the user's keyword research.     | <p>_Status_:Guest, User, Lawyer</p>      |  
 
-
 ### _Algorithm_:
 >1.Go to the Main page.<br>
 >2.Start typing query in the search field.<br>
->3.After query will be done, click to the search icon  to search for.<br>
+>3.After query will be done, click to the search icon to search for.<br>
 
 ###  What can be found using this feature :
 
-#### _questions_(by title)
+#### _questions_
 Returns to the user questions with characters that match the user's entered characters, if such questions exist
 if not, it will return to him
 string: "no matches"
 
+![SearchUI](https://user-images.githubusercontent.com/43117184/55682776-acf1cd00-5959-11e9-8397-80f35009ca87.jpg)
 
 ***
 
@@ -35,22 +35,11 @@ string: "no matches"
 #### News *
 #### Categories of questions**
 #### About Us*
+#### Reviews
 
-![leftsidebar](https://user-images.githubusercontent.com/43117184/55386563-9579a500-5551-11e9-8d28-745b27417d16.jpeg)
 
-### AT THE TOP OF THE SITE:
 
-#### Search Bar**
-#### All questions**
-#### Most Liked**(exist, but not implemented)
-#### Newest**(exist, but not implemented)
-#### Unanswered**(exist, but not implemented)
-
-![navigation](https://user-images.githubusercontent.com/43117184/55386775-0ae57580-5552-11e9-8914-84d600b6c0f9.jpeg)
-
-### DASHBOARD
-
-![body](https://user-images.githubusercontent.com/43117184/55386806-19339180-5552-11e9-9725-29f7c758bdfe.jpeg)
+![HomeUI](https://user-images.githubusercontent.com/43117184/55683416-5ab4aa00-5961-11e9-8b6f-9ab93a363fdd.jpg)
 
 
 * ## CATEGORIES OF QUESTIONS**
@@ -60,77 +49,17 @@ string: "no matches"
 
 ## Categories:
 
-#### Answered:
-
-* _Marriage and family_
-* _Citizenship, passport, registration_
-* _Border, Visa, Customs_ 
-* _Traffic accident, traffic police, car design_
-* _Housing, housing and communal services, homeowners associations, neighbors_
+#### Example Categories:
 * _Copyright protection_
 * _Consumer Protection_
 * _Credits, return of debts_
 * _Taxes, Duties, Patents_
-* _Inheritance, Testament_
-* _Real Estate Rental_
-* _Registration of organizations, licenses_
-* _Army service_
-* _Social Protection_
-* _Labor law_
 * _Criminal proceedings_
-
-#### Other
-
-* ## ALL QUESTIONS
-| Description    |                         
-|---------|
-| Contains all questions(answered and unanswered)       | 
-
-* ## MOST LIKED
-| Description    |                         
-|---------|
-| Contains questions with the biggest amount of likes among other questions    | 
-
-## Prerequisite feature:
-#### Like Question
-| Description    | Who can      |                          
-|---------|-----------|
-| With click on "like" Button(represented in gui) user can express that they like this question     | <p>_Status_:User, Lawyer</p>      |  
-
-
-### _Algorithm_:
->1.Find like button allocated near to each question.<br>
->2.Click it<br>
+etc
 
 
 
-* ## DISLIKE QUESTION
-
-| Description    | Who can      |                          
-|---------|-----------|
-| With click on "dislike" Button(represented in gui) user can express that they does not like this question      | <p>_Status_: User, Lawyer</p>      |  
-
-### _Algorithm_:
->1.Find dislike button allocated near to each question.<br>
->2.Click it<br>
-
-
-* ## NEWEST
-
-| Description    |                          
-|---------|
-| List of questions that were been created recently      |
-
-  
-
-#### Time Limit:
-
-
-* ## UNANSWERED:
-| Description    |                        
-|---------|
-| List of questions that were not  been answered     | 
-
+***
 
 
 # 3.QUESTIONS AND ANSWERS
@@ -144,29 +73,31 @@ string: "no matches"
 >1.Go to the Main page.<br>
 >1.Find "Ask question" button which allocated at top right side of the site.<br>
 >2.Click on the "Ask question button".<br>
->3.Write down own question.<br>
+>3.Write down own question and subject.<br>
 >4.Click on the submit button.<br>
+
+![AskQuestionUI](https://user-images.githubusercontent.com/43117184/55683525-81bfab80-5962-11e9-8ed2-fe4fd473020e.jpg)
 
 * ## SEE WHO ANSWERS
 | Description    | Who can      |                          
 |---------|-----------|
-| Main function of the site     | <p>_Status_: User, Lawyer</p>      | 
+| The username of the answer author will be displayed.     | <p>_Status_: Guest, User, Lawyer</p>      | 
 
+
+***
 
 # 4.RATING/TOP**
  
-* ## SEE TOP ACTIVE LAWYERS
-| Description    | Who can      |                          
-|---------|-----------|
-| Main function of the site     | <p>_Status_: User, Lawyer</p>      | 
 
 
 * ## SEE TOP 10 LAWYERS
 | Description    | Who can      |                          
 |---------|-----------|
-| Main function of the site     | <p>_Status_: User, Lawyer</p>      | 
+| List of the most active lawyers, that is, those who have a greater number of answers to users' questions.    | <p>_Status_: User, Lawyer</p>      | 
 
 
+
+***
 
 
 # 4. ADMIN PRIVILEGES**
@@ -179,10 +110,5 @@ string: "no matches"
 * ## BUN USERS
 | Description    | Who can      |                          
 |---------|-----------|
-|     | <p>_Status_: Admins</p>      | 
-
-
-
-
-
+| Limit the ability of the user temporarily or permanently.   | <p>_Status_: Admins</p>      | 
 
