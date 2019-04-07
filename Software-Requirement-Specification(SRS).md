@@ -1,6 +1,32 @@
-[Link to srs](https://docs.google.com/document/d/1yYgnRb1Q25UDzACHwHd5Nl4MN3lYW_XbyEtqGp8opLQ/edit?usp=sharing)
-
-Table of Content:
+# **Table of Content:**
+- [Introduction](#introduction)
+  - [Purpose](#purpose)
+  - [Scope](#scope)
+- [Definition, Acronyms and Abbreviations](#definition-Acronyms-and-Abbreviations)
+- [References](#references)
+- [Project name](#project-name)
+- [Team](#team)
+- [Overall Description](#overall-Description)
+  - [Problem Statement](#problem-Statement)
+  - [Background](#background)
+  - [Objectives](#objectives)
+- [Functional Requirements](#functional-Requirements)
+  - [Registration](#registration)
+  - [Account](#account)
+  - [Navigation](#navigation)
+  - [Features](#features)
+  - [Admin](#admin)
+- [Requirements](#requirements)
+  - [User and Lawyers Requirements](#user-and-lawyer-requirements)
+  - [Admin Requirements](#admin-Requirements)
+- [Technical Requirements](#technical-Requirements)
+  - [Security](#security)
+  - [Maintainability](#maintainability)
+  - [Usability](#usability)
+  - [Localization Support](#localization-Support)
+  - [Availability](#availability)
+- [System Requirements](#system-Requirements)
+- [Deployment Requirements](#deployment-Requirements)
 
 
 
@@ -107,7 +133,7 @@ Getting information. To develop such system that will  contain useful informatio
 ![deleteaccUC](https://user-images.githubusercontent.com/43117184/55685722-5eedc100-597b-11e9-9cf0-fc01e82b1658.jpg)
 ![avatarUC](https://user-images.githubusercontent.com/43117184/55685727-62814800-597b-11e9-834f-9e0c8c14577d.jpg)
 
-### 3.**Naviagtion**
+### 3.**Navigation**
 
 ![NavigationUC](https://user-images.githubusercontent.com/43117184/55686190-e50c0680-597f-11e9-91a8-32fbc56ef506.jpg)
 
@@ -147,8 +173,7 @@ Users should be able to view the status of question.
 Users and guests should be able to switch between languages.
 Large numbers of users should be able to use the application simultaneously.
 The performance of the application should not degrade with an increase in the number of goods or services offered.
-User should be able to leave review about the site work.  
-| 
+User should be able to leave review about the site work.  | 
 
 
 | Lawyer Requirements    | 
@@ -168,9 +193,10 @@ Lawyers should be able to view the status of question.
 Lawyers should be able to use convenient language for them.
 Large numbers of lawyers should be able to use the application simultaneously.
 The performance of the application should not degrade with an increase in the number of goods or services offered.
-Lawyers should be able to leave review about the site work.
-| 
+Lawyers should be able to leave review about the site work.| 
 
+
+### **Admin Requirements**
 
 | Admin Requirements    | 
 |---------|
@@ -180,3 +206,32 @@ Site administrators should be able to change the status of questions  by users a
 Administrator should be able to control all users.   |
 
 
+***
+
+# **Technical Requirements**
+
+### **Security**
+Provide different kinds of the  requirements to users and lawyers of the system such as require the use of password or confirmed email after resetting password. Lawyers should be verified by admin.
+### **Maintainability**
+Maintenance is one form of change that typically done after development has been completed.As the times changes, so do the needs. This system requires updation of information of the database by the admin. Any other feature as per the requirement can be added later at any time.
+### **Usability**
+Each user or lawyer can have personal account and customize it, use search box, have responsible web system, so that will be convenient on any device.
+### **Localization Support**
+The system allows to users and lawyers to switch between languages.
+### **Availability**
+The application will run 24 X 7 if internet connection is available.
+
+
+***
+
+# **System Requirements**
+The system will be able to be viewed in all types of modern website browsers such as, Chrome, Firefox, Mozilla & Safari.
+
+
+***
+# **Deployment Requirements**
+Users does not need To install any tools to run the system since OLA is web based.
+
+
+
+[Go Up](#table-of-Content)
