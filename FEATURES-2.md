@@ -1,4 +1,5 @@
-*-sprint1
+
+*-sprint1<br>
 **-sprint2
 
 
@@ -21,7 +22,7 @@ Returns to the user questions with characters that match the user's entered char
 if not, it will return to him
 string: "no matches"
 
-![SearchUI](https://user-images.githubusercontent.com/43117184/55682776-acf1cd00-5959-11e9-8397-80f35009ca87.jpg)
+![SearchUI](https://user-images.githubusercontent.com/43001116/55698610-8b8bf200-59e8-11e9-8fd8-d96cfe66e931.jpg)
 
 ***
 
@@ -31,15 +32,19 @@ string: "no matches"
 
 ### LEFT SIDE BAR: 
 
-#### Main *
+#### Home *
+#### Lawyers **
 #### News *
+#### Questions**
 #### Categories of questions**
 #### About Us*
 #### Reviews
 
 
 
-![HomeUI](https://user-images.githubusercontent.com/43117184/55683416-5ab4aa00-5961-11e9-8b6f-9ab93a363fdd.jpg)
+![HomeUI](https://user-images.githubusercontent.com/49383651/55698090-1e775d00-59e6-11e9-8f6a-428f6c8f9ab1.jpg)
+
+![leftSideBarUI](https://user-images.githubusercontent.com/49383651/55698134-4ebefb80-59e6-11e9-982d-250f2d091b54.jpg)
 
 
 * ## CATEGORIES OF QUESTIONS**
@@ -57,6 +62,12 @@ string: "no matches"
 * _Criminal proceedings_
 etc
 
+* ## LAWYERS**
+| Description    |                         
+|---------|
+| Contains two pages with raiting of lawyers.       | 
+#### Top Active Lawyers
+#### Top 10 lawyers
 
 
 ***
@@ -71,12 +82,12 @@ etc
 
 ### _Algorithm_:
 >1.Go to the Main page.<br>
->1.Find "Ask question" button which allocated at top right side of the site.<br>
+>1.Find "Ask question" button which allocated at top side of the site.<br>
 >2.Click on the "Ask question" button.<br>
 >3.Write down own question and subject.<br>
 >4.Click on the submit button.<br>
 
-![AskQuestionUI](https://user-images.githubusercontent.com/43117184/55683525-81bfab80-5962-11e9-8ed2-fe4fd473020e.jpg)
+![AskQuestionUI](https://user-images.githubusercontent.com/49383651/55698176-8168f400-59e6-11e9-8f45-0ba2201de6f3.jpg)
 
 * ## SEE WHO ANSWERS
 | Description    | Who can      |                          
@@ -88,27 +99,40 @@ etc
 
 # 4.RATING/TOP**
  
+A rating is an evaluation or assessment of something, in terms of quality, quantity, or some combination of both.
+Purpose of raiting in Online Law Consultant is to create healthy competition among lawyers and help for users to choose appropriate lawyer.<br>
+
+There are two options:
+
+
+* ## SEE TOP ACTIVE LAWYERS
+| Description    | Who can      |                          
+|---------|-----------|
+| List of the most active lawyers, that is, those who have a greater number of answers to users' questions.    | <p>_Status_: Guest, User, Lawyer</p>      | 
+
+### _Algorithm_:
+>1.Go to the Main page.<br>
+>2.Find "Top Active Lawyers" button.<br>
+>3.Click on it and you can be able to read list of top active lawyers.<br>
 
 
 * ## SEE TOP 10 LAWYERS
 | Description    | Who can      |                          
 |---------|-----------|
-| List of the most active lawyers, that is, those who have a greater number of answers to users' questions.    | <p>_Status_: User, Lawyer</p>      | 
+| List of the best lawyers, that is, those who have a greater number of likes and have good reviews.    | <p>_Status_: Guest, User, Lawyer</p>      |
 
-
+### _Algorithm_:
+>1.Go to the Main page.<br>
+>2.Find "Top 10 Lawyers" button.<br>
+>3.Click on it and you can be able to read list of top lawyers.<br>
 
 ***
 
 
 # 5. ADMIN PRIVILEGES**
 
-* ## DELETE USERS
+* ## DELETE(BUN) USERS
 | Description    | Who can      |                          
 |---------|-----------|
-| Remove user from database     | <p>_Status_: Admins</p>      | 
-
-* ## BUN USERS
-| Description    | Who can      |                          
-|---------|-----------|
-| Limit the ability of the user temporarily or permanently.   | <p>_Status_: Admins</p>      | 
+| Remove user from the system     | <p>_Status_: Admins</p>      | 
 
