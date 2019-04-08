@@ -46,6 +46,11 @@ string: "no matches"
 
 ![leftSideBarUI](https://user-images.githubusercontent.com/49383651/55698134-4ebefb80-59e6-11e9-982d-250f2d091b54.jpg)
 
+![AboutUsUI](https://user-images.githubusercontent.com/43001116/55698684-dad22280-59e8-11e9-8fc3-c161f3d99552.jpg)
+
+![LeaveReviewUI](https://user-images.githubusercontent.com/43001116/55698732-1cfb6400-59e9-11e9-816a-19150867283c.jpg)
+
+![ReviewsUI](https://user-images.githubusercontent.com/43001116/55698771-4c11d580-59e9-11e9-8d03-0e9988e9fc3e.jpg)
 
 * ## CATEGORIES OF QUESTIONS**
 | Description    |                         
