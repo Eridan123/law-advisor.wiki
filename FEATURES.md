@@ -1,4 +1,3 @@
-*-sprint1
 
 # 1.REGISTRATION
  ## SIGH UP
@@ -126,43 +125,8 @@ After a user login, user will have access from same machine to all its data even
 
 ***
 
-# 2.NAVIGATION ON THE SITE
 
-## Website structure
-
-### Pages: 
-#### Main *
-#### News *
-#### Questions
-#### Lawyers
-#### About Us*
-
-
-* ## VISIT THE MAIN PAGE
-| Description    | Who can      |                          
-|---------|-----------|
-| The main(or home) page is used to facilitate navigation to other pages on the site by providing links to prioritized and recent articles and pages.       | <p>_Status_:Guest, User, Lawyer</p>      |  
-
-![HomeUI](https://user-images.githubusercontent.com/43117184/56234069-4c276a80-60a6-11e9-8670-6b12f3b3c6db.jpg)
-
-* ## VISIT THE NEWS PAGE 
-| Description    | Who can      |                          
-|---------|-----------|
-| The news page is about last updates.     | <p>_Status_:Guest, User, Lawyer</p>      | 
-
-![NewsUI](https://user-images.githubusercontent.com/43117184/56234160-8133bd00-60a6-11e9-8b17-6717ef3142ec.jpg)
-
-* ## VISIT THE 'ABOUT US" PAGE
-
-| Description    | Who can      |                          
-|---------|-----------|
-| Brief description about company.      | <p>_Status_:Guest, User, Lawyer</p>      | 
-
-![AboutUsUI](https://user-images.githubusercontent.com/43117184/56234198-9b6d9b00-60a6-11e9-9cf5-fc4a62325121.jpg)
-
-***
-
-# 4.ACCOUNT 
+# 2.ACCOUNT 
 * ## UPDATE/ DELETE ACCOUNT INFORMATION
 | Description    | Who can      |                          
 |---------|-----------|
