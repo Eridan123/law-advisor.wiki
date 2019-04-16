@@ -15,7 +15,7 @@
 >2.Start typing query in the search field.<br>
 >3.After query will be done, click to the search icon to search for.<br>
 
-###  What can be found using this feature :
+###  What can be found using this feature: 
 
 #### _questions_
 Returns to the user questions with characters that match the user's entered characters, if such questions exist
