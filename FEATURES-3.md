@@ -79,7 +79,7 @@
 * ## SEE LIKES NEAR THE QUESTIONS
 | Description    | Who can      | 
 |---------|-----------|
-| the number of users who liked any question is displayed.  | <p>_Status_:Guest, User, Lawyer</p>      |  
+| the number of users who liked some question is displayed.  | <p>_Status_:Guest, User, Lawyer</p>      |  
 
 
 
