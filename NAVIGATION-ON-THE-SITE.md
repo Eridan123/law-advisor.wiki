@@ -78,6 +78,10 @@ etc
 
 ***
 * ## REVIEWS**
+| Description    |                         
+|---------|
+| Contains messages from users with their opinions of a lawyers (positive or negative)       | 
 
-
+![ReviewsUI](https://user-images.githubusercontent.com/43117184/56231142-922d0000-609f-11e9-86ef-c3c9a0a0858e.jpg)
+![LeaveReviewsUI](https://user-images.githubusercontent.com/43117184/56231230-c9031600-609f-11e9-8077-eb2269430205.jpg)
 
