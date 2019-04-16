@@ -10,10 +10,12 @@
 >2.Find "Inform Us" button.<br>
 >3.Write and send message.
 
+
+
 * ## LEAVE A REVIEWS ABOUT LAWYERS 
 | Description    | Who can      | 
 |---------|-----------|
-|  a function that allows users to leave messages (as text) with their opinion of a lawyer (positive or negative)   | <p>_Status_:User, Lawyer</p>      |  
+|  a function that allows users to leave messages (as text) with their opinion of a lawyer (positive or negative)   | <p>_Status_:User</p>      |  
 
 ### _Algorithm_:
 >1.Go to the Main page.<br>
@@ -27,7 +29,7 @@
 * Everybosy is Feeling part of a community and wanting to give back
 
 ![ReviewsUI](https://user-images.githubusercontent.com/43117184/56231142-922d0000-609f-11e9-86ef-c3c9a0a0858e.jpg)
-![LeaveReviewsUI](https://user-images.githubusercontent.com/43117184/56231230-c9031600-609f-11e9-8077-eb2269430205.jpg)
+![LeaveReviewsUI](https://user-images.githubusercontent.com/43117184/56236018-77ac5400-60aa-11e9-8e99-fbef1f029f5f.jpg)
 
 ***
 
@@ -35,34 +37,28 @@
 
 
 * ## SEE IF MY ANSWER WAS HELPFUL
-| Description    | Who can      | 
+| Description    | For Who     | 
 |---------|-----------|
-|     | <p>_Status_:Guest, User, Lawyer</p>      |  
+|   function for lawyers information: users may rate answers.  | <p>_Status_:Lawyer</p>      |  
 
-### _Algorithm_:
+
+* _Each lawyer has own answers._
+* _Near to any answer will be rating of it_.
 
 ***
-
 
 
 * ## SEE QUESTIONS STATUS
-| Description    | Who can      | 
+| Description    | For who      | 
 |---------|-----------|
-|     | <p>_Status_:Guest, User, Lawyer</p>      |  
+|  to be aware if the question has already been answered  | <p>_Status_:Guest, User, Lawyer</p>      |  
 
-### _Algorithm_:
+### Two Options:
+* Answered
+* Unanswered
 
 ***
 
-
-* ## SEE SIMILIAR QUESTIONS
-| Description    | Who can      | 
-|---------|-----------|
-|     | <p>_Status_:Guest, User, Lawyer</p>      |  
-
-### _Algorithm_:
-
-***
 
 
 * ## CHOOSE QUESTION BY DATE
@@ -83,16 +79,15 @@
 * ## SEE LIKES NEAR THE QUESTIONS
 | Description    | Who can      | 
 |---------|-----------|
-|  be able to see if questions has many likes or not   | <p>_Status_:Guest, User, Lawyer</p>      |  
-
-### _Algorithm_:
+| the number of users who liked any question is displayed.  | <p>_Status_:Guest, User, Lawyer</p>      |  
 
 
-Prerequisite feature:
+
+#### Prerequisite feature:
 * ## Like the question:
 | Description    | Who can      | 
 |---------|-----------|
-|    | <p>_Status_:Guest, User, Lawyer</p>      |  
+|  click on "like" button: express that you like, enjoy or support certain content(question).  | <p>_Status_: User, Lawyer</p>      |  
 
 
 ***
@@ -102,25 +97,28 @@ Prerequisite feature:
 * ## SEE MOST VIEWED QUESTIONS
 | Description    | Who can      | 
 |---------|-----------|
-|     | <p>_Status_:Guest, User, Lawyer</p>      |  
+|  function that allows to view most popular questions(most visited by users)   | <p>_Status_:Guest, User, Lawyer</p>      |  
 
 ### _Algorithm_:
+>1.Go to the Main Page.<br>
+>2.Open "Questions" Page<br>
+>3.Find "Most viewed questions" header with content.
+
+* _list of questions will be sorted by views_
+* _questions with the most amount of views will appear on the top of the list._
 
 ***
 * ## BE INFORMED IF MY QUESTION IS ANSWERED
-| Description    | Who can      | 
+| Description    | For Who     | 
 |---------|-----------|
-|     | <p>_Status_:Guest, User, Lawyer</p>      |  
+|  receive a notification that the question was answered | <p>_Status_: User</p>      |  
 
 ### _Algorithm_:
+>1.Write a question using "Ask Question" feature or skip if question was written by you already.<br>
+>2.After question has been answered, on email of author of question will be send message about it.  
 
-***
-* ## LIKE THE QUESTION
-| Description    | Who can      | 
-|---------|-----------|
-|     | <p>_Status_:Guest, User, Lawyer</p>      |  
 
-### _Algorithm_:
+
 
 
 
