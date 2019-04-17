@@ -7,8 +7,8 @@
 
 ### _Algorithm_:
 >1.Go to the Main page.<br>
->2.Find "Inform Us" button.<br>
->3.Write and send message.
+>2.Find "Technical Support" page.<br>
+>3.Write and send message by clicking to "send" button.
 
 
 
