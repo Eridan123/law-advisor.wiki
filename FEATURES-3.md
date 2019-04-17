@@ -24,7 +24,7 @@
 ### _Algorithm_:
 >1.Go to the Main page.<br>
 >2.Find "Reviews" button.<br>
->3.Write review and save by clicking on "add review" button.
+>3.Write review and save by clicking on "Add review" button.
 
 ###  Why it is need :
 
