@@ -4,7 +4,8 @@
 
 # 1.WEBSITE STRUCTURE
 
-![SiteUI](https://user-images.githubusercontent.com/43117184/56235025-534f7800-60a8-11e9-98fc-f645581953e8.jpg)
+
+![homeUI](https://user-images.githubusercontent.com/43117184/56261336-773ca900-60fc-11e9-9ac2-2b8bd577ab50.png)
 
 ### LEFT SIDE BAR: 
 
@@ -31,14 +32,15 @@
 |---------|-----------|
 | The main(or home) page is used to facilitate navigation to other pages on the site by providing links to prioritized and recent articles and pages.       | <p>_Status_:Guest, User, Lawyer</p>      |  
 
-![HomeUI](https://user-images.githubusercontent.com/43117184/56234069-4c276a80-60a6-11e9-8670-6b12f3b3c6db.jpg)
+
+![home](https://user-images.githubusercontent.com/43117184/56261457-e2867b00-60fc-11e9-83d0-d5e632c7b047.jpeg)
 
 * ## NEWS* 
 | Description    | Who can      |                          
 |---------|-----------|
 | The news page is about last updates.     | <p>_Status_:Guest, User, Lawyer</p>      | 
 
-![NewsUI](https://user-images.githubusercontent.com/43117184/56234160-8133bd00-60a6-11e9-8b17-6717ef3142ec.jpg)
+![news](https://user-images.githubusercontent.com/43117184/56261557-4741d580-60fd-11e9-8311-bf7318f07be5.png)
 
 * ## ABOUT US*
 
@@ -56,15 +58,8 @@
 |---------|
 | Contains questions divided into relevant categories       | 
 
-## Categories:
 
-#### Example Categories:
-* _Copyright protection_
-* _Consumer Protection_
-* _Credits, return of debts_
-* _Taxes, Duties, Patents_
-* _Criminal proceedings_
-etc
+![Categories](https://user-images.githubusercontent.com/43117184/56261627-9b4cba00-60fd-11e9-933c-03463c433b3a.png)
 
 * ## LAWYERS**
 | Description    |                         
@@ -84,7 +79,7 @@ etc
 |---------|
 | Contains messages from users with their opinions of a lawyers (positive or negative)       | 
 
-![ReviewsUI](https://user-images.githubusercontent.com/43117184/56231142-922d0000-609f-11e9-86ef-c3c9a0a0858e.jpg)
+![Reviews](https://user-images.githubusercontent.com/43117184/56261698-d949de00-60fd-11e9-96b1-93eb885c375b.png)
 ![LeaveReviewsUI](https://user-images.githubusercontent.com/43117184/56240566-b09df600-60b5-11e9-870f-d60ce25638c5.jpg)
 
 
