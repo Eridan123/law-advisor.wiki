@@ -32,7 +32,7 @@
 * Users are Praising and helping the company if the experience was positive
 * Everybosy is Feeling part of a community and wanting to give back
 
-![ReviewsUI](https://user-images.githubusercontent.com/43117184/56231142-922d0000-609f-11e9-86ef-c3c9a0a0858e.jpg)
+![Reviews](https://user-images.githubusercontent.com/43117184/56261698-d949de00-60fd-11e9-96b1-93eb885c375b.png)
 ![LeaveReviewsUI](https://user-images.githubusercontent.com/43117184/56236018-77ac5400-60aa-11e9-8e99-fbef1f029f5f.jpg)
 
 ***
