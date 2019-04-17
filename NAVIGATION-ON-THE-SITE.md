@@ -15,8 +15,10 @@
 #### Categories**
 #### About Us*
 #### Reviews***
+#### Technical Support***
 
-![leftSideBarUI](https://user-images.githubusercontent.com/49383651/55698134-4ebefb80-59e6-11e9-982d-250f2d091b54.jpg)
+
+![Screenshot from 2019-04-17 10-24-27](https://user-images.githubusercontent.com/43117184/56261036-5889e280-60fb-11e9-97a7-13024f423914.png)
 
 
 ***
@@ -84,4 +86,16 @@ etc
 
 ![ReviewsUI](https://user-images.githubusercontent.com/43117184/56231142-922d0000-609f-11e9-86ef-c3c9a0a0858e.jpg)
 ![LeaveReviewsUI](https://user-images.githubusercontent.com/43117184/56240566-b09df600-60b5-11e9-870f-d60ce25638c5.jpg)
+
+
+
+***
+
+* ## TECHNICAL SUPPORT**
+| Description    |                         
+|---------|
+| Contains form where you can send a message that contains detailed information about mistake that occurred during of usage of the web-site      | 
+
+![Screenshot from 2019-04-17 10-29-45](https://user-images.githubusercontent.com/43117184/56261192-e665cd80-60fb-11e9-8c31-93e104babc42.png)
+
 
