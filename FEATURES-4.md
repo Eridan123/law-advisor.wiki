@@ -43,7 +43,8 @@
 
 ### _Algorithm_:
 >1.Go to the Main page.<br>
->2.CLick "Evaluate".<br>
+>2.Go to Technical Support page.<br>
+>2.CLick to "Evaluate The Web-Site".<br>
 >3.Fill the form by following instructions.
 
 ### Five Options:
