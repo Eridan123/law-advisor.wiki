@@ -217,7 +217,14 @@ Maintenance is one form of change that typically done after development has been
 ### **Usability**
 Each user or lawyer can have personal account and customize it, use search box, have responsible web system, so that will be convenient on any device.
 ### **Localization Support**
-The system allows to users and lawyers to switch between languages.
+The system allows to users and lawyers to switch between languages.<br>
+
+Three available languages:
+
+* Russian
+* English
+* Kyrgyz
+
 ### **Availability**
 The application will run 24 X 7 if internet connection is available.
 
