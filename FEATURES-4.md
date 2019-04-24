@@ -1,4 +1,7 @@
-# 1.ADMIN PRIVILEGES 
+# 1.TECHNICAL SUPPORT
+
+
+## 1.2 ADMIN PRIVILEGES 
 * ## GET NOTIFICATIONS ABOUT MISTAKES ON WEBSITE
 
 | Description    | 
@@ -22,22 +25,17 @@
 
 
 * ## RECEIVE EVALUATION OF QUALITY OF WEB-SITE(ADM5)
-| Description    | Who can      | 
-|---------|-----------|
-|   | <p>_Status_:User</p>      |  
+| Description    | 
+|---------|
+|  receive messages from users about the site in a quantitative form  |  
 
 
 
-
-
-
-***
-
-# 2.TECHNICAL SUPPORT
+## 2.1 USERS AND LAWYERS
 
 
 * ## EVALUATE QUALITY OF WEB-SITE(USE22)
-| Description    | For Who     | 
+| Description    | Who can    | 
 |---------|-----------|
 |   a function that allows users to express their opinion about the site in a quantitative form  | <p>_Status_:Lawyer, User</p>      |  
 
@@ -64,8 +62,35 @@
 * Functionality
 
 
+***
+# 2.ADDITIONAL REGISTRATION FEATURES
+* ## LOGIN WITH GOOGLE ACCOUNT
+| Description    | Who can    | 
+|---------|-----------|
+|   a function that allows users to enter to the site with google account instead of username and password  | <p>_Status_:Lawyer, User</p>      |  
+
+### _Algorithm_:
+>1.Open Login Form.<br>
+>2.Click to Connect with Google account.<br>
+>3.Enter email and password of google account.<br>
+
 
 ***
 
+# 3. LANGUAGE SUPPORT
+* ## SWITCH BETWEEN LANGUAGES
+| Description    | Who can    | 
+|---------|-----------|
+|   a function that allows users to change the language of the system  | <p>_Status_:Lawyer, User, Guest</p>      |  
 
+### Three Options:
+* _English_- default language of the web-site
+* _Russian_
+* _Kyrgyz_
+
+### _Algorithm_:
+>1.Go to the Main page.<br>
+>2.Find the Language bar at the right top of the website.<br>
+>3.CLick to Languages button to see available languages.<br>
+>4.Choose any of them and click to change current language of the system to selected one.
  
