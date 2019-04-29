@@ -31,6 +31,7 @@
 
 
 
+
 ## 2.1 USERS AND LAWYERS
 
 
@@ -39,11 +40,15 @@
 |---------|-----------|
 |   a function that allows users to express their opinion about the site in a quantitative form  | <p>_Status_:Lawyer, User</p>      |  
 
+
+![evaluate](https://user-images.githubusercontent.com/43117184/56875459-f322e380-6a62-11e9-9390-3f8980092a69.png)
+
 ### _Algorithm_:
 >1.Go to the Main page.<br>
 >2.Go to Technical Support page.<br>
->2.CLick to "Evaluate The Web-Site".<br>
 >3.Fill the form by following instructions.
+
+
 
 ### Five Options:
 * 1: _Very bad_
@@ -60,6 +65,7 @@
 * Ease of use of the site
 * Site interface
 * Functionality
+
 
 
 ***
