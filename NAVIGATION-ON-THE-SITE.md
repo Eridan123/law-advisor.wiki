@@ -35,7 +35,7 @@
 | The main(or home) page is used to facilitate navigation to other pages on the site by providing links to prioritized and recent articles and pages.       | <p>_Status_:Guest, User, Lawyer</p>      |  
 
 
-![home](https://user-images.githubusercontent.com/43117184/56261457-e2867b00-60fc-11e9-83d0-d5e632c7b047.jpeg)
+![home](https://user-images.githubusercontent.com/43117184/56877280-a93ffa80-6a6e-11e9-8163-4eec081ae6c8.png)
 
 * ## NEWS* 
 | Description    | Who can      |                          
