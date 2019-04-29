@@ -6,7 +6,7 @@
 # 1.WEBSITE STRUCTURE
 
 
-![homeUI](https://user-images.githubusercontent.com/43117184/56261336-773ca900-60fc-11e9-9ac2-2b8bd577ab50.png)
+![mainmmain](https://user-images.githubusercontent.com/43117184/56877108-89f49d80-6a6d-11e9-9459-25866ac53573.png)
 
 ### LEFT SIDE BAR: 
 
@@ -21,7 +21,7 @@
 #### FAQ****
 
 
-![mainmmain](https://user-images.githubusercontent.com/43117184/56877108-89f49d80-6a6d-11e9-9459-25866ac53573.png)
+![englang](https://user-images.githubusercontent.com/43117184/56877136-bdcfc300-6a6d-11e9-803b-84a1ab38fc8c.png)
 
 
 ***
@@ -42,8 +42,7 @@
 |---------|-----------|
 | The news page is about last updates.     | <p>_Status_:Guest, User, Lawyer</p>      | 
 
-![news](https://user-images.githubusercontent.com/43117184/56261557-4741d580-60fd-11e9-8311-bf7318f07be5.png)
-
+![news](https://user-images.githubusercontent.com/43117184/56877173-f4a5d900-6a6d-11e9-804e-57048b8bdb80.png)
 * ## ABOUT US*
 
 | Description    | Who can      |                          
@@ -74,6 +73,8 @@
 #### Top Active Lawyers
 #### Top 10 lawyers
 
+![toplaw](https://user-images.githubusercontent.com/43117184/56877217-39ca0b00-6a6e-11e9-9fab-171fd9cfea17.png)
+
 
 ***
 * ## REVIEWS**
@@ -94,5 +95,15 @@
 | Contains form where you can send a message that contains detailed information about mistake that occurred during of usage of the web-site      | 
 
 ![Screenshot from 2019-04-17 10-29-45](https://user-images.githubusercontent.com/43117184/56261192-e665cd80-60fb-11e9-8c31-93e104babc42.png)
+
+***
+
+
+* ## FAQ**
+| Description    |                         
+|---------|
+| Contains frequently asked questions by users or lawyers     | 
+
+
 
 
