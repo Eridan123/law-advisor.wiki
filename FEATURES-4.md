@@ -94,6 +94,13 @@
 * _Russian_
 * _Kyrgyz_
 
+![lang](https://user-images.githubusercontent.com/43117184/56876949-8ca2c300-6a6c-11e9-8510-d20b6cee44c9.png)
+
+
+![kglang](https://user-images.githubusercontent.com/43117184/56877033-194d8100-6a6d-11e9-8579-2ce4365f1c44.png)
+![englang](https://user-images.githubusercontent.com/43117184/56877034-1b174480-6a6d-11e9-874e-dc81381fc0c4.png)
+![ruslang](https://user-images.githubusercontent.com/43117184/56877053-32563200-6a6d-11e9-9104-384b6e45ccf5.png)
+
 ### _Algorithm_:
 >1.Go to the Main page.<br>
 >2.Find the Language bar at the right top of the website.<br>
