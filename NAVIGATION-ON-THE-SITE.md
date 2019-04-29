@@ -1,6 +1,7 @@
 *- sprint1<br>
 **- sprint2<br>
-***- sprint3
+***- sprint3<br>
+****-sprint4
 
 # 1.WEBSITE STRUCTURE
 
@@ -17,9 +18,10 @@
 #### About Us*
 #### Reviews***
 #### Technical Support***
+#### FAQ****
 
 
-![Screenshot from 2019-04-17 10-24-27](https://user-images.githubusercontent.com/43117184/56261036-5889e280-60fb-11e9-97a7-13024f423914.png)
+![mainmmain](https://user-images.githubusercontent.com/43117184/56877108-89f49d80-6a6d-11e9-9459-25866ac53573.png)
 
 
 ***
